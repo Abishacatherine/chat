@@ -1,0 +1,14 @@
+POST http://localhost:8000/fraud/predict
+Content-Type: application/json
+Authorization: Bearer YOUR_ACCESS_TOKEN_HERE
+Accept: application/json
+
+{
+  "amount": 1200,
+  "location_risk_score": 3,
+  "device_risk_score": 2,
+  "time_since_last_transaction": 3600,
+  "merchant_category": 5,
+  "is_weekend": false,
+  "hour_of_day": 14
+}
